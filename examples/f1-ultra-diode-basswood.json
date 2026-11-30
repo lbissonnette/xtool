@@ -1,0 +1,241 @@
+{
+  "title": "LASER TEST CARD",
+  "machine": {
+    "id": "F1Ultra",
+    "laser": ""
+  },
+  "material": {
+    "name": "3mm basswood plywood",
+    "thickness": 3
+  },
+  "layout": {
+    "width": 200,
+    "margin": 4,
+    "gap": 3,
+    "padding": 2.5,
+    "radius": 3,
+    "originX": 5,
+    "originY": 5,
+    "showMmPerMin": false,
+    "maxHeight": 210
+  },
+  "text": {
+    "size": 1.6,
+    "process": {
+      "op": "fill",
+      "power": 18,
+      "speed": 200,
+      "passes": 1,
+      "density": 100
+    }
+  },
+  "frames": {
+    "enabled": true,
+    "process": {
+      "op": "score",
+      "power": 10,
+      "speed": 120,
+      "passes": 1
+    }
+  },
+  "ruler": {
+    "enabled": true
+  },
+  "cut": {
+    "op": "cut",
+    "power": 100,
+    "speed": 3,
+    "passes": 1
+  },
+  "outline": {
+    "enabled": true,
+    "output": false,
+    "hole": true,
+    "process": {
+      "op": "cut",
+      "power": 100,
+      "speed": 3,
+      "passes": 1
+    }
+  },
+  "panels": [
+    {
+      "type": "cutGrid",
+      "enabled": true,
+      "powers": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "speeds": [
+        1.6,
+        2.2,
+        3.1,
+        4.3,
+        6,
+        8.3,
+        12,
+        16
+      ],
+      "passes": 1,
+      "cell": 5,
+      "gap": 1.6
+    },
+    {
+      "type": "engraveGrid",
+      "enabled": true,
+      "powers": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "speeds": [
+        50,
+        72,
+        100,
+        145,
+        210,
+        300
+      ],
+      "density": 100,
+      "cell": 5,
+      "gap": 1.2
+    },
+    {
+      "type": "imageWedge",
+      "enabled": true,
+      "steps": 11,
+      "power": 25,
+      "minPower": 0,
+      "speed": 150,
+      "dpi": 254,
+      "bitmapMode": "Grayscale",
+      "width": 56,
+      "height": 14
+    },
+    {
+      "type": "kerf",
+      "enabled": true,
+      "offsets": [
+        -0.12,
+        -0.06,
+        0,
+        0.06,
+        0.12
+      ],
+      "slotLength": 8,
+      "gauge": 10
+    },
+    {
+      "type": "scanOffset",
+      "enabled": true,
+      "speeds": [
+        60,
+        120,
+        180,
+        240,
+        300
+      ],
+      "power": 18,
+      "density": 100,
+      "barWidth": 2,
+      "barHeight": 16
+    },
+    {
+      "type": "focus",
+      "enabled": false,
+      "lines": 7,
+      "length": 16,
+      "spacing": 3
+    },
+    {
+      "type": "threshold",
+      "enabled": true,
+      "powers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "speed": 100,
+      "density": 100,
+      "bandHeight": 1.2,
+      "width": 26
+    },
+    {
+      "type": "interval",
+      "enabled": true,
+      "intervals": [
+        0.06,
+        0.1,
+        0.14,
+        0.18
+      ],
+      "power": 18,
+      "speed": 200,
+      "size": 9
+    },
+    {
+      "type": "flex",
+      "enabled": true,
+      "spacings": [
+        1.2,
+        2
+      ],
+      "slitGap": 2,
+      "width": 28,
+      "height": 12
+    },
+    {
+      "type": "air",
+      "enabled": true,
+      "size": 10
+    },
+    {
+      "type": "textSize",
+      "enabled": true,
+      "sizes": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4
+      ],
+      "sample": "Ag8"
+    },
+    {
+      "type": "passes",
+      "enabled": true,
+      "passes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "power": 100,
+      "speed": 6,
+      "size": 6
+    }
+  ]
+}

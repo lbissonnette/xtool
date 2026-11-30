@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.xcs
+!test/fixtures/*.xcs
+.DS_Store
