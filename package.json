@@ -1,0 +1,29 @@
+{
+  "name": "xtool-test-card",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate configurable laser settings test cards and export them as xTool Studio (.xcs) projects.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "xtool-test-card": "src/cli.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "card": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:font": "node scripts/build-font.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "opentype.js": "^1.3.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.4"
+  }
+}

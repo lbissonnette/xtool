@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Laser Test Card</title>
+    <meta name="description" content="Build laser settings test cards and export them as xTool Studio projects." />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 7h3v3H7zM11.5 7h3v3h-3zM16 7h1M7 11.5h3v3H7zM11.5 11.5h3v3h-3zM7 17h10" fill="currentColor" stroke="currentColor" stroke-width=".6"/></svg>
+        <div>
+          <h1>Laser Test Card</h1>
+          <p>Calibration cards for xTool lasers, exported as Studio projects</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="open-config" type="button" class="ghost">Open config</button>
+        <input id="load-config" type="file" accept=".json,application/json" hidden />
+        <button id="dl-config" type="button" class="ghost">Save config</button>
+        <button id="reset" type="button" class="ghost">Reset</button>
+        <button id="dl-svg" type="button" class="ghost">SVG</button>
+        <button id="dl-xcs" type="button" class="primary">Download .xcs</button>
+      </div>
+    </header>
+    <main class="layout">
+      <aside id="sidebar" aria-label="Card settings"></aside>
+      <section class="stage" aria-label="Preview">
+        <div class="stage-head">
+          <span id="status" class="status"></span>
+          <div id="pages" class="pages"></div>
+        </div>
+        <ul id="warnings" class="warnings" hidden></ul>
+        <div id="preview" class="preview"></div>
+        <p class="legend">
+          <span><i class="sw burn"></i>engrave</span>
+          <span><i class="sw cut"></i>cut</span>
+          <span><i class="sw off"></i>in file, output off</span>
+        </p>
+      </section>
+    </main>
+    <script type="module" src="/src/web/main.ts"></script>
+  </body>
+</html>
